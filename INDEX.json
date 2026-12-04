@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+  "seal": "OMEGA-000001642",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T12:54:18Z",
+  "sealed_merkle_root": "6e348f928af269fe42a27dbeb80317de06fd22bd3b20dce66f944dd6c4c52265",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr23-trinity-verified-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001642",
+   "seal_number": 1642,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "6e348f928af269fe42a27dbeb80317de06fd22bd3b20dce66f944dd6c4c52265",
+   "verifier": "verify_ksr23_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_35240f2518254755a8708956",
+   "sealed_at": "2026-12-02T12:54:18Z",
+   "bundle": "https://clawx.click/evidence/ksr23-trinity-verified-rsi-2026-12-02/"
+  }
+ }
+}
